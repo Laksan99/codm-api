@@ -1,0 +1,30 @@
+{
+  "name": "codm-api",
+  "version": "1.0.0",
+  "description": "Unoffical Call Of Duty Mobile API",
+  "keywords": [
+    "CODM",
+    "Call-Of-Duty"
+  ],
+  "homepage": "https://github.com/Harry260/CODM-API#readme",
+  "bugs": {
+    "url": "https://github.com/Harry260/CODM-API/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harry260/CODM-API.git"
+  },
+  "license": "MIT",
+  "author": "Harry260",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
