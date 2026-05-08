@@ -83,6 +83,10 @@ app.get("/claim/:userId", (req, res) => {
       });
     });
 });
+//add a root / redited to https://github.com/Harry260/codm-api
+app.get("/", (req, res) => {
+  res.redirect("https://github.com/Harry260/codm-api");
+});
 
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
